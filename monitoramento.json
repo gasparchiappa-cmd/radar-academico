@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T08:26:41.667324+00:00",
+  "atualizado_em": "2026-12-16T04:59:51.373113+00:00",
   "instituicoes": [
     {
       "id": "1",
@@ -8,7 +8,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:51.155799+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.363006+00:00",
       "status": "Consulta parcial: candidatos a revisar",
       "candidatos_encontrados": 25,
       "tentativas": [
@@ -59,7 +59,7 @@
         "https://www2.faccat.br/portal/"
       ],
       "limitacao": "Página inclui resultados históricos. Publicação de edital atual depende de link público extraível.",
-      "ultima_consulta": "2026-12-15T08:25:51.156338+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.363871+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 12,
       "tentativas": [
@@ -113,7 +113,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:51.156734+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.364497+00:00",
       "status": "Consulta parcial: nenhum link acadêmico extraído",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -140,7 +140,7 @@
       "regiao": "RS",
       "enabled": true,
       "limitacao": "Página pública consultada é voltada a técnico-administrativos. Cobertura docente não demonstrada; não interpretar como ausência de vagas docentes.",
-      "ultima_consulta": "2026-12-15T08:25:51.157053+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.365415+00:00",
       "status": "Consulta parcial: nenhum link acadêmico extraído",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -169,7 +169,7 @@
       "urls_adicionais": [
         "https://pucrs.gupy.io/"
       ],
-      "ultima_consulta": "2026-12-15T08:25:51.157647+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.369750+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 3,
       "tentativas": [
@@ -185,7 +185,7 @@
           "tipo": "configurada",
           "url_final": "https://pucrs.gupy.io/",
           "status": "HTTP OK",
-          "resumo_sha256": "af55c2861c8ebdef80e8b2aa99579f7f7fe2d3e139e32a6bb79ef63d11339ce2"
+          "resumo_sha256": "c6f252a68733023c79fe3632d119e49ae9380aad1f57bda5fbb911e6ffebf813"
         }
       ],
       "paginas_consultadas": 2,
@@ -193,7 +193,7 @@
       "url_final": "https://portal.pucrs.br/sobre-a-pucrs/trabalhe-conosco/",
       "links_academicos_extraidos": 3,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "8161d72c2c9bbd0ca7dbd223bb805aee66d30a90b8837b0f40edfebaf932e773"
+      "resumo_sha256": "2718f944cc3110dc01a1b310cef88366a9a8d06a2d5956e300c3c88d809e3e97"
     },
     {
       "id": "6",
@@ -202,24 +202,24 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:51.163263+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.371909+00:00",
       "status": "Consultada: candidatos a revisar",
-      "candidatos_encontrados": 8,
+      "candidatos_encontrados": 6,
       "tentativas": [
         {
           "url": "https://unisinos.gupy.io/",
           "tipo": "configurada",
           "url_final": "https://unisinos.gupy.io/",
           "status": "HTTP OK",
-          "resumo_sha256": "03ffc2351e625e3d5a1062846cc5c09d2251363bbacb74493280f685d7903782"
+          "resumo_sha256": "4e07f3026ebd5af4939cb8ca436d6e5172294ff89ca6f5f34de6f7514305b5b9"
         }
       ],
       "paginas_consultadas": 1,
       "falhas_navegacao": 0,
       "url_final": "https://unisinos.gupy.io/",
-      "links_academicos_extraidos": 8,
+      "links_academicos_extraidos": 6,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "03ffc2351e625e3d5a1062846cc5c09d2251363bbacb74493280f685d7903782"
+      "resumo_sha256": "4e07f3026ebd5af4939cb8ca436d6e5172294ff89ca6f5f34de6f7514305b5b9"
     },
     {
       "id": "7",
@@ -231,7 +231,7 @@
       "urls_adicionais": [
         "https://editais.feevale.br/"
       ],
-      "ultima_consulta": "2026-12-15T08:25:51.534023+00:00",
+      "ultima_consulta": "2026-12-16T04:58:38.466882+00:00",
       "status": "Consulta parcial: sem cobertura integral",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -265,24 +265,24 @@
       "regiao": "RS",
       "enabled": true,
       "urls_adicionais": [],
-      "ultima_consulta": "2026-12-15T08:25:51.539810+00:00",
-      "status": "Consultada: portal informa nenhuma vaga",
+      "ultima_consulta": "2026-12-16T04:58:38.515739+00:00",
+      "status": "Consulta parcial: nenhum link acadêmico extraído",
       "candidatos_encontrados": 0,
       "tentativas": [
         {
           "url": "https://www.ulbra.br/carreiras/aelbra",
           "tipo": "configurada",
-          "url_final": "https://www.ulbra.br/carreiras/aelbra",
+          "url_final": "https://www.ulbra.br/carreiras",
           "status": "HTTP OK",
-          "resumo_sha256": "8adc2d0ac00d80d4540529388f81c89211021cfcca7dec01fe1f862a51a18c01"
+          "resumo_sha256": "ade5d99e302c8e264af222ee12b57bc1bfc072e9441fa3a465da419df3b362e9"
         }
       ],
       "paginas_consultadas": 1,
       "falhas_navegacao": 0,
-      "url_final": "https://www.ulbra.br/carreiras/aelbra",
+      "url_final": "https://www.ulbra.br/carreiras",
       "links_academicos_extraidos": 0,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "8adc2d0ac00d80d4540529388f81c89211021cfcca7dec01fe1f862a51a18c01"
+      "resumo_sha256": "ade5d99e302c8e264af222ee12b57bc1bfc072e9441fa3a465da419df3b362e9"
     },
     {
       "id": "9",
@@ -291,7 +291,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:51.915299+00:00",
+      "ultima_consulta": "2026-12-16T04:58:39.365780+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 2,
       "tentativas": [
@@ -339,7 +339,7 @@
       "regiao": "RS",
       "enabled": true,
       "urls_adicionais": [],
-      "ultima_consulta": "2026-12-15T08:25:52.343722+00:00",
+      "ultima_consulta": "2026-12-16T04:58:40.051610+00:00",
       "status": "Consulta parcial: candidatos a revisar",
       "candidatos_encontrados": 11,
       "tentativas": [
@@ -387,7 +387,7 @@
       "regiao": "RS",
       "enabled": true,
       "limitacao": "Acesso de rede externo pode falhar. Falha não indica ausência de edital.",
-      "ultima_consulta": "2026-12-15T08:25:52.544509+00:00",
+      "ultima_consulta": "2026-12-16T04:58:41.644150+00:00",
       "status": "Falha",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -411,45 +411,22 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:54.313865+00:00",
-      "status": "Consultada: candidatos a revisar",
-      "candidatos_encontrados": 13,
+      "ultima_consulta": "2026-12-16T04:58:42.011001+00:00",
+      "status": "Falha",
+      "candidatos_encontrados": 0,
       "tentativas": [
         {
           "url": "https://www.ufsm.br/pro-reitorias/progep/busca?area=editais&order=DESC&orderby=modified&q=&sites%5B%5D=341",
           "tipo": "configurada",
-          "url_final": "https://www.ufsm.br/pro-reitorias/progep/busca?area=editais&order=DESC&orderby=modified&q=&sites%5B%5D=341",
-          "status": "HTTP OK",
-          "resumo_sha256": "b190176e23bb03b0e0b0799d4ec2e6048e95640b1e786251cc83c010694042bd"
-        },
-        {
-          "url": "https://www.ufsm.br/pro-reitorias/progep/busca/?q=&sites%5B%5D=341&orderby=modified&order=DESC&perpage=15&area=editais&tipo_edital=&licitacao_edital=&concurso_edital=&outro_edital=",
-          "tipo": "navegacao",
-          "url_final": "https://www.ufsm.br/pro-reitorias/progep/busca?q=&sites%5B%5D=341&orderby=modified&order=DESC&perpage=15&area=editais&tipo_edital=&licitacao_edital=&concurso_edital=&outro_edital=",
-          "status": "HTTP OK",
-          "resumo_sha256": "b190176e23bb03b0e0b0799d4ec2e6048e95640b1e786251cc83c010694042bd"
-        },
-        {
-          "url": "https://www.ufsm.br/pro-reitorias/progep/coordenadoria-de-concursos-ccon",
-          "tipo": "navegacao",
-          "url_final": "https://www.ufsm.br/pro-reitorias/progep/coordenadoria-de-concursos-ccon",
-          "status": "HTTP OK",
-          "resumo_sha256": "df9649a2ee65fd312f480726ea89f1aae12b0094448decc6c22c20fc1827e997"
-        },
-        {
-          "url": "https://www.ufsm.br/pro-reitorias/progep/coordenadoria-de-concursos",
-          "tipo": "navegacao",
-          "url_final": "https://www.ufsm.br/pro-reitorias/progep/coordenadoria-de-concursos",
-          "status": "HTTP OK",
-          "resumo_sha256": "cf8021760350056e869c0122bcb04c02362b2a908af4d460fffa5f63b93a1519"
+          "status": "Falha",
+          "erro": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
-      "paginas_consultadas": 4,
+      "paginas_consultadas": 0,
       "falhas_navegacao": 0,
-      "url_final": "https://www.ufsm.br/pro-reitorias/progep/busca?area=editais&order=DESC&orderby=modified&q=&sites%5B%5D=341",
-      "links_academicos_extraidos": 13,
+      "links_academicos_extraidos": 0,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "fac4a582cd91f559fd1a8f50ee63cc41abe2da8438a66de473839e8c6865ca77"
+      "erro": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "13",
@@ -458,7 +435,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:55.719113+00:00",
+      "ultima_consulta": "2026-12-16T04:58:43.750950+00:00",
       "status": "Falha",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -483,7 +460,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:56.868180+00:00",
+      "ultima_consulta": "2026-12-16T04:58:45.184005+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 2,
       "tentativas": [
@@ -530,7 +507,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:56.933490+00:00",
+      "ultima_consulta": "2026-12-16T04:58:45.193916+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 5,
       "tentativas": [
@@ -577,8 +554,8 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:25:57.881558+00:00",
-      "status": "Consultada: candidatos a revisar",
+      "ultima_consulta": "2026-12-16T04:58:46.839257+00:00",
+      "status": "Consulta parcial: candidatos a revisar",
       "candidatos_encontrados": 1,
       "tentativas": [
         {
@@ -605,17 +582,16 @@
         {
           "url": "https://uergs.edu.br/editais-especificos",
           "tipo": "navegacao",
-          "url_final": "https://uergs.edu.br/editais-especificos",
-          "status": "HTTP OK",
-          "resumo_sha256": "4f5b58ca7a9d68802043924f3d1ffaddb9c1859671241c4d7e4c133777d66573"
+          "status": "Falha",
+          "erro": "<urlopen error timed out>"
         }
       ],
-      "paginas_consultadas": 4,
-      "falhas_navegacao": 0,
+      "paginas_consultadas": 3,
+      "falhas_navegacao": 1,
       "url_final": "https://uergs.edu.br/concursos-publicos-e-processos-seletivos-funcionais",
       "links_academicos_extraidos": 1,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "38f145ad44f20b4cfc17de2c63937150a122c61097bf9d7534e5d3705b62127b"
+      "resumo_sha256": "e829743fad2451d7a0a6c4e9a542a6a43139e597c8fc0062d4c57f0da507b2c7"
     },
     {
       "id": "17",
@@ -625,7 +601,7 @@
       "regiao": "Expansão",
       "enabled": true,
       "urls_adicionais": [],
-      "ultima_consulta": "2026-12-15T08:25:58.507666+00:00",
+      "ultima_consulta": "2026-12-16T04:58:47.284377+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 7,
       "tentativas": [
@@ -672,7 +648,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:00.293532+00:00",
+      "ultima_consulta": "2026-12-16T04:58:48.523271+00:00",
       "status": "Consulta parcial: nenhum link acadêmico extraído",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -698,7 +674,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:01.221516+00:00",
+      "ultima_consulta": "2026-12-16T04:58:49.746200+00:00",
       "status": "Consulta parcial: candidatos a revisar",
       "candidatos_encontrados": 7,
       "tentativas": [
@@ -707,7 +683,7 @@
           "tipo": "configurada",
           "url_final": "https://www.sg.unicamp.br/concursos",
           "status": "HTTP OK",
-          "resumo_sha256": "b61d3c0486c5df3be7b4edac357e9dd2121f6f8f3da8e26376e73c76af14bec1"
+          "resumo_sha256": "ad95a7e673c8dcf047b2a2b1bb8b576f236e0d425d57f8c7dd04b63900fc6989"
         },
         {
           "url": "https://login.sg.unicamp.br/v1.1/sign-in/?siteUrl=http%3A%2F%2Fwww.sg.unicamp.br%2Fconcursos&continue=https%3A%2F%2Fwww.sg.unicamp.br%2Fconcursos",
@@ -721,14 +697,14 @@
           "tipo": "navegacao",
           "url_final": "https://www.sg.unicamp.br/gde/areas-e-disciplinas-concursaveis/catalogo",
           "status": "HTTP OK",
-          "resumo_sha256": "c0f9fbbc540aa31c82a2a6f0ae8e394e8cb9ed15b57fa78904aaf3b4d34ce2b8"
+          "resumo_sha256": "454d0fe575ced466f1bdbe5f0916ef9c15ced1ffabb575ce4145ca3227bcdb7b"
         },
         {
           "url": "https://www.sg.unicamp.br/gde/procedimentos-para-realizacao/concurso-livre-docente",
           "tipo": "navegacao",
           "url_final": "https://www.sg.unicamp.br/gde/procedimentos-para-realizacao/concurso-livre-docente",
           "status": "HTTP OK",
-          "resumo_sha256": "90b01bc49c5aa4d2b57b8f8d0933b83b792d2cd8f00e0540f3dc837b5b40a3f1"
+          "resumo_sha256": "06716da427c6b6daba975f88a6e4e9d749ba2ff160930fe2cfa9bc499ef4c555"
         }
       ],
       "paginas_consultadas": 3,
@@ -736,7 +712,7 @@
       "url_final": "https://www.sg.unicamp.br/concursos",
       "links_academicos_extraidos": 7,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "5f2056a0b884137d9e1535e8b1f50acb622603b12b4f8bf812475eb8b3f9d5d9"
+      "resumo_sha256": "fcd6f4a867c9607fd0ea2eb889e7f4c81d451a5b7262a75d2c8bb96fa049bb2d"
     },
     {
       "id": "20",
@@ -745,7 +721,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:01.680399+00:00",
+      "ultima_consulta": "2026-12-16T04:58:50.430694+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 9,
       "tentativas": [
@@ -792,7 +768,7 @@
       "pais": "Portugal",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:01.886941+00:00",
+      "ultima_consulta": "2026-12-16T04:58:51.642096+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 30,
       "tentativas": [
@@ -801,28 +777,28 @@
           "tipo": "configurada",
           "url_final": "https://www.ulisboa.pt/info/concursos-para-docentes",
           "status": "HTTP OK",
-          "resumo_sha256": "6e436a74cc33f67c749474926d038f9ec85b9543fd95c3be1ccd05bc83840727"
+          "resumo_sha256": "3d7f917ea3e732bc8fe648fae27d2480ad4cac8171593aa07efaeba9f248ca73"
         },
         {
           "url": "https://www.ulisboa.pt/info/concursos-para-investigadores",
           "tipo": "navegacao",
           "url_final": "https://www.ulisboa.pt/info/concursos-para-investigadores",
           "status": "HTTP OK",
-          "resumo_sha256": "bdf1d77b1d1daea59179935ea52be7da83eaedc7007765e2133bc6a75929b514"
+          "resumo_sha256": "dbdc8f46e12c130812a328dc3eb30b7116914e94dfe55397955bde2d7239bdd5"
         },
         {
           "url": "https://www.ulisboa.pt/info/concursos-para-dirigentes",
           "tipo": "navegacao",
           "url_final": "https://www.ulisboa.pt/info/concursos-para-dirigentes",
           "status": "HTTP OK",
-          "resumo_sha256": "0530d8f5fb2cb185c57b249faf39909e50903063ac733ab583b8384f9e4e59a9"
+          "resumo_sha256": "e498b0be65cebad260a706a04cd126f140ab0de040420c07940c9639093db1d3"
         },
         {
           "url": "https://www.ulisboa.pt/info/concursos-para-tecnicos-e-administrativos",
           "tipo": "navegacao",
           "url_final": "https://www.ulisboa.pt/info/concursos-para-tecnicos-e-administrativos",
           "status": "HTTP OK",
-          "resumo_sha256": "e7906590e42611da39e50adf9ff66bebc36b924289a82f89512b700b18231f20"
+          "resumo_sha256": "c52bb10a152bb202134c34b5201cda86718a6bf05aa284a5c30578f946b694b4"
         }
       ],
       "paginas_consultadas": 4,
@@ -830,7 +806,7 @@
       "url_final": "https://www.ulisboa.pt/info/concursos-para-docentes",
       "links_academicos_extraidos": 30,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "980010d2480c8bbc10d46851ade4cc7c316ab0d07f744e76998778188a452307"
+      "resumo_sha256": "870d6abaaecdb7e27e9307642948470bcea0d9b1ed4a8f918474a3984afe1784"
     },
     {
       "id": "22",
@@ -840,7 +816,7 @@
       "regiao": "Expansão",
       "enabled": true,
       "urls_adicionais": [],
-      "ultima_consulta": "2026-12-15T08:26:04.999308+00:00",
+      "ultima_consulta": "2026-12-16T04:58:55.522490+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 1,
       "tentativas": [
@@ -849,7 +825,7 @@
           "tipo": "configurada",
           "url_final": "https://noticias.up.pt/oportunidades/",
           "status": "HTTP OK",
-          "resumo_sha256": "f058c080a85990b4c699d8b75bd4dde819449caab9578b760e5679521a8f9ceb"
+          "resumo_sha256": "316bd2f9eb6a4dbc65d13e3cd03fb15a83ba87add9e197256bf4e531add07a91"
         },
         {
           "url": "https://noticias.up.pt/oportunidades/?tipo=premios-e-concursos",
@@ -878,7 +854,7 @@
       "url_final": "https://noticias.up.pt/oportunidades/",
       "links_academicos_extraidos": 1,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "53a03fe3b8741c26c5126dc87f261b51acaa85c3aea5c4e8a9c77c27b9d9eeca"
+      "resumo_sha256": "85df16ae3d9f6cbc955b317e88b958559ac29e8867724939b77cb6e06adc8e12"
     },
     {
       "id": "23",
@@ -887,7 +863,7 @@
       "pais": "Reino Unido",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:06.283091+00:00",
+      "ultima_consulta": "2026-12-16T04:58:57.832085+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 7,
       "tentativas": [
@@ -896,28 +872,28 @@
           "tipo": "configurada",
           "url_final": "https://jobs.nottingham.ac.uk/vacancies.aspx",
           "status": "HTTP OK",
-          "resumo_sha256": "db01f300572d61ff2ce4077f65e708bb3ce00e8387fac548bdb71bf93ad8f41e"
+          "resumo_sha256": "ad5ea72fcb2014417dda1aec1ac9e6ce47f291696ac29cd59f28f30e238ac842"
         },
         {
           "url": "https://jobs.nottingham.ac.uk/vacancies.aspx?type=5",
           "tipo": "navegacao",
           "url_final": "https://jobs.nottingham.ac.uk/vacancies.aspx?type=5",
           "status": "HTTP OK",
-          "resumo_sha256": "db01f300572d61ff2ce4077f65e708bb3ce00e8387fac548bdb71bf93ad8f41e"
+          "resumo_sha256": "ad5ea72fcb2014417dda1aec1ac9e6ce47f291696ac29cd59f28f30e238ac842"
         },
         {
           "url": "https://jobs.nottingham.ac.uk/vacancies.aspx?type=10",
           "tipo": "navegacao",
           "url_final": "https://jobs.nottingham.ac.uk/vacancies.aspx?type=10",
           "status": "HTTP OK",
-          "resumo_sha256": "02b57636d615e45ac6765c90fce818eaefe1a9559fa47c3232699d0598579646"
+          "resumo_sha256": "583e24c398c382ec472472ad9f9c7132d5b2e168a9150ed3c142a295018bffa7"
         },
         {
           "url": "https://jobs.nottingham.ac.uk/vacancies.aspx?type=9",
           "tipo": "navegacao",
           "url_final": "https://jobs.nottingham.ac.uk/vacancies.aspx?type=9",
           "status": "HTTP OK",
-          "resumo_sha256": "52da62468293725fa012a5128f16219b6011fe9635417a3141ef58b7f20ac72c"
+          "resumo_sha256": "660f8c4d7b7db5ea7a216896c819e3b3b93281ed6f5c50323e52beb691eadf86"
         }
       ],
       "paginas_consultadas": 4,
@@ -925,7 +901,7 @@
       "url_final": "https://jobs.nottingham.ac.uk/vacancies.aspx",
       "links_academicos_extraidos": 7,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "3ac2a13e45aa6c8ef58e723e9524d13f8d20a7627ca5cdfe2d904bd74657be3b"
+      "resumo_sha256": "6a179422551bf7db6516cf9cfcd6a467cdbca0943bf1aac9059ee825610f41db"
     },
     {
       "id": "24",
@@ -937,7 +913,7 @@
       "urls_adicionais": [
         "https://about.unimelb.edu.au/careers/erecruitment"
       ],
-      "ultima_consulta": "2026-12-15T08:26:07.637736+00:00",
+      "ultima_consulta": "2026-12-16T04:58:58.537883+00:00",
       "status": "Falha",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -967,7 +943,7 @@
       "pais": "Brasil",
       "regiao": "RS",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:08.800101+00:00",
+      "ultima_consulta": "2026-12-16T04:58:58.944415+00:00",
       "status": "Falha",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -991,7 +967,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:09.459082+00:00",
+      "ultima_consulta": "2026-12-16T04:58:59.641593+00:00",
       "status": "Falha",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -1015,7 +991,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:09.647532+00:00",
+      "ultima_consulta": "2026-12-16T04:58:59.663462+00:00",
       "status": "Consultada: candidatos a revisar",
       "candidatos_encontrados": 4,
       "tentativas": [
@@ -1038,7 +1014,7 @@
           "tipo": "navegacao",
           "url_final": "https://www.unifal-mg.edu.br/dips/edital-no-116-2026-processo-seletivo-para-professora-substitutoa-na-area-de-atuacao-em-ciencias-atuariais-instituto-de-ciencias-sociais-aplicadas/",
           "status": "HTTP OK",
-          "resumo_sha256": "73446b42c8a5f2e26a65f1bf5ea4e2d17cac373d3f347bf0f384f9762ec34da7"
+          "resumo_sha256": "28a09915aa40cb1164bf8282d5bf56af78758046d283dcd80341634dc9ef6378"
         },
         {
           "url": "https://www.unifal-mg.edu.br/dips/edital-no-110-2026-processo-seletivo-para-professora-substitutoa-na-area-de-atuacao-em-linguistica-e-literatura-letras/",
@@ -1053,7 +1029,7 @@
       "url_final": "https://www.unifal-mg.edu.br/dips/professor-substituto/",
       "links_academicos_extraidos": 4,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "bfb06437c511a014e3083e3e75440c3be1b1f0170b0c7dd9c94ae94cf05c4cce"
+      "resumo_sha256": "e8fba6a6ae55e211da5ffead728bd7279aed64cbce18cc7e395058d7274ba84d"
     },
     {
       "id": "28",
@@ -1062,7 +1038,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:10.856598+00:00",
+      "ultima_consulta": "2026-12-16T04:58:59.850350+00:00",
       "status": "Consulta parcial: nenhum link acadêmico extraído",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -1088,45 +1064,24 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:11.318586+00:00",
-      "status": "Consulta parcial: nenhum link acadêmico extraído",
-      "candidatos_encontrados": 0,
+      "ultima_consulta": "2026-12-16T04:59:00.012927+00:00",
+      "status": "Consultada: candidatos a revisar",
+      "candidatos_encontrados": 1,
       "tentativas": [
         {
           "url": "https://www.udesc.br/processoseletivo",
           "tipo": "configurada",
           "url_final": "https://www.udesc.br/home",
           "status": "HTTP OK",
-          "resumo_sha256": "383317d0b2604c717cd7c9c57bfb3576e9933a25ba49a00052872e9c118b4d14"
-        },
-        {
-          "url": "https://www.udesc.br/noticia/udesc_joinville_lanca_dois_editais_de_apoio_a_atividades_para_2027",
-          "tipo": "navegacao",
-          "url_final": "https://www.udesc.br/noticia/udesc_joinville_lanca_dois_editais_de_apoio_a_atividades_para_2027",
-          "status": "HTTP OK",
-          "resumo_sha256": "ee39d613fedc544e79861c48f8f9d99a172eac032cf455f8c96f635d3909fcb5"
-        },
-        {
-          "url": "https://www.udesc.br/cct/extensao/editais",
-          "tipo": "navegacao",
-          "url_final": "https://www.udesc.br/cct/extensao/editais",
-          "status": "HTTP OK",
-          "resumo_sha256": "60ef316501fc396a892001b211f50e96508ce1bf28d2114f9399c5b21bd6bf4f"
-        },
-        {
-          "url": "https://www.udesc.br/arquivos/cct/id_cpmenu/610/Anexo_Edital_n_23_2026_17967283353145_610.doc",
-          "tipo": "navegacao",
-          "url_final": "https://www.udesc.br/arquivos/cct/id_cpmenu/610/Anexo_Edital_n_23_2026_17967283353145_610.doc",
-          "status": "HTTP OK",
-          "resumo_sha256": "59c29be4410bb99bd61927c4412065693470d8ecf9df271780b50db272031f1a"
+          "resumo_sha256": "8cea339ed10208854e87a73f8340aca3cd977cd93842460c60695642693b1723"
         }
       ],
-      "paginas_consultadas": 4,
+      "paginas_consultadas": 1,
       "falhas_navegacao": 0,
       "url_final": "https://www.udesc.br/home",
-      "links_academicos_extraidos": 0,
+      "links_academicos_extraidos": 1,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "9c15bb7eff545cda006252c0796944afd19a07fdb7ed93890ba1b898ff9ef137"
+      "resumo_sha256": "8cea339ed10208854e87a73f8340aca3cd977cd93842460c60695642693b1723"
     },
     {
       "id": "30",
@@ -1135,7 +1090,7 @@
       "pais": "Brasil",
       "regiao": "Expansão",
       "enabled": true,
-      "ultima_consulta": "2026-12-15T08:26:12.071630+00:00",
+      "ultima_consulta": "2026-12-16T04:59:00.383297+00:00",
       "status": "Consulta parcial: candidatos a revisar",
       "candidatos_encontrados": 18,
       "tentativas": [
@@ -1144,7 +1099,7 @@
           "tipo": "configurada",
           "url_final": "https://www2.ufjf.br/concursos/",
           "status": "HTTP OK",
-          "resumo_sha256": "f3cd0e5c249a7c57b894d8bc6e353e3ff6505b4e4d26b63e9e7d49ca4104c149"
+          "resumo_sha256": "2f0afb31c6e1c552cadb10b38739ec05a661e155c91d0f96bfb955d8811e4a25"
         },
         {
           "url": "https://www2.ufjf.br/concursos/sitemap/",
@@ -1172,7 +1127,7 @@
       "url_final": "https://www2.ufjf.br/concursos/",
       "links_academicos_extraidos": 18,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "326e126a3fc5cdcdb2ff5500790c062c789882a8ad43bed6e3928d94d8833be1"
+      "resumo_sha256": "db3ecf613da572f1fb35c4133712992630f8bbfe435712f168ca94d7c6527ca7"
     },
     {
       "id": "31",
@@ -1182,7 +1137,7 @@
       "regiao": "Expansão EAD",
       "enabled": true,
       "limitacao": "Docência EAD não implica teletrabalho integral; verificar edital, local de gravação/aulas e titulação mínima e máxima.",
-      "ultima_consulta": "2026-12-15T08:26:12.724322+00:00",
+      "ultima_consulta": "2026-12-16T04:59:01.367884+00:00",
       "status": "Consulta parcial: nenhum link acadêmico extraído",
       "candidatos_encontrados": 0,
       "tentativas": [
@@ -1191,7 +1146,7 @@
           "tipo": "configurada",
           "url_final": "https://www.uninter.com/trabalhe-conosco/",
           "status": "HTTP OK",
-          "resumo_sha256": "b3847c668807064fca280a5bc38ef0759d90e5eb5fd0b106864c8d1aaf47c759"
+          "resumo_sha256": "daf9ee0cec03a0ab56234362394fb13cdc71189aa82e36ffe8d735a464729de5"
         }
       ],
       "paginas_consultadas": 1,
@@ -1199,7 +1154,7 @@
       "url_final": "https://www.uninter.com/trabalhe-conosco/",
       "links_academicos_extraidos": 0,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "b3847c668807064fca280a5bc38ef0759d90e5eb5fd0b106864c8d1aaf47c759"
+      "resumo_sha256": "daf9ee0cec03a0ab56234362394fb13cdc71189aa82e36ffe8d735a464729de5"
     },
     {
       "id": "32",
@@ -1209,7 +1164,7 @@
       "regiao": "Programa nacional",
       "enabled": true,
       "limitacao": "Índice oficial de chamadas PROFIX; a elegibilidade de Fisioterapia, o prazo e a modalidade de bolsa precisam ser conferidos em cada edital das FAPs/instituições. A página geral não é uma vaga.",
-      "ultima_consulta": "2026-12-15T08:26:12.856049+00:00",
+      "ultima_consulta": "2026-12-16T04:59:01.448145+00:00",
       "status": "Consulta parcial: candidatos a revisar",
       "candidatos_encontrados": 1,
       "tentativas": [
@@ -1218,7 +1173,7 @@
           "tipo": "configurada",
           "url_final": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/programas/profix/editais-lancados",
           "status": "HTTP OK",
-          "resumo_sha256": "18f9a5037e544416be7d1f0b2d084f33f8878e48bee92489c871328df22ac178"
+          "resumo_sha256": "281c0a9d8a8a29df5f68efa725c7ea1a2a18f6b38311105ca06de2bf60202e51"
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/servidores/concursos",
@@ -1245,34 +1200,34 @@
       "url_final": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/programas/profix/editais-lancados",
       "links_academicos_extraidos": 1,
       "limite_candidatos_atingido": false,
-      "resumo_sha256": "6207461c9c80e32144434207798bab946764ca32b73e02076d53c1aa22afa17d"
+      "resumo_sha256": "cd0333b75279b3be613016b443c3175523f287beec125622510c54c791c31bc6"
     }
   ],
   "noticias": [
     {
       "consulta": "concurso professor fisioterapia universidade inscrições",
       "erro": null,
-      "resultados": 65
+      "resultados": 64
     },
     {
       "consulta": "professor fisioterapia centro universitário contratação",
       "erro": null,
-      "resultados": 70
+      "resultados": 73
     },
     {
       "consulta": "edital professor visitante fisioterapia doutorado",
       "erro": null,
-      "resultados": 11
+      "resultados": 9
     },
     {
       "consulta": "concurso professor adjunto fisioterapia",
       "erro": null,
-      "resultados": 58
+      "resultados": 56
     },
     {
       "consulta": "concurso professor assistente fisioterapia",
       "erro": null,
-      "resultados": 67
+      "resultados": 65
     },
     {
       "consulta": "edital PROFIX fisioterapia reabilitação",
@@ -1282,12 +1237,12 @@
     {
       "consulta": "PROFIX fixação doutores ciências da saúde",
       "erro": null,
-      "resultados": 9
+      "resultados": 10
     },
     {
       "consulta": "professor fisioterapia convocatoria universidad",
       "erro": null,
-      "resultados": 61
+      "resultados": 62
     },
     {
       "consulta": "plaza profesor fisioterapia universidad España",
@@ -1302,7 +1257,7 @@
     {
       "consulta": "assistant professor visiting professor physical therapy university",
       "erro": null,
-      "resultados": 42
+      "resultados": 41
     },
     {
       "consulta": "professor fisioterapia EAD remoto online híbrido universidade contratação",
@@ -1315,20 +1270,20 @@
       "resultados": 0
     }
   ],
-  "total": 240,
+  "total": 241,
   "validadas": 0,
   "encerradas": 39,
   "anuncios_verificados": 0,
   "triagem": {
     "Candidato": 15,
     "Duplicata": 1,
-    "Fora da prioridade": 220,
+    "Fora da prioridade": 221,
     "Histórico": 4
   },
   "instituicoes_tentadas": 32,
-  "instituicoes_com_leitura": 27,
-  "consultas_parciais": 12,
-  "candidatos_coletados": 201,
+  "instituicoes_com_leitura": 26,
+  "consultas_parciais": 13,
+  "candidatos_coletados": 188,
   "novos_registros": 1,
-  "falhas": 5
+  "falhas": 6
 }
